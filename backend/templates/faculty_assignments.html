@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Faculty Assignments</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>Faculty Portal</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/faculty-dashboard">
+
+                <li>
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-courses">
+
+                <li>
+
+                    📚 Courses
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-assignments">
+
+                <li class="active">
+
+                    📝 Assignments
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-attendance">
+
+                <li>
+
+                    📊 Attendance
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-coding">
+
+                <li>
+
+                    💻 Coding Problems
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-students">
+
+                <li>
+
+                    👨‍🎓 Students
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-profile">
+
+                <li>
+
+                    👤 Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Assignment Evaluation Portal 📝
+
+                </h1>
+
+                <p>
+
+                    Upload assignments, verify student submissions and allot marks.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    18
+
+                </h2>
+
+                <p>
+
+                    Assignments Uploaded
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    132
+
+                </h2>
+
+                <p>
+
+                    PDFs Submitted
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    24
+
+                </h2>
+
+                <p>
+
+                    Pending Evaluation
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    91%
+
+                </h2>
+
+                <p>
+
+                    Submission Rate
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CREATE ASSIGNMENT -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Upload New Assignment
+
+            </h2>
+
+        </div>
+
+        <div class="compiler-container">
+
+            <form>
+
+                <input
+                    type="text"
+                    placeholder="Assignment Title"
+                    class="input-field"
+                >
+
+                <br><br>
+
+                <textarea
+                    placeholder="Assignment Description"
+                    class="input-field input-box"
+                ></textarea>
+
+                <br><br>
+
+                <input
+                    type="date"
+                    class="input-field"
+                >
+
+                <br><br>
+
+                <button
+                    type="submit"
+                    class="run-btn"
+                >
+
+                    Upload Assignment
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- ASSIGNMENT STATUS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Assignment Submission Status
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Assignment
+
+                </th>
+
+                <th>
+
+                    Submitted
+
+                </th>
+
+                <th>
+
+                    Pending
+
+                </th>
+
+                <th>
+
+                    Deadline
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    AI Mini Project
+
+                </td>
+
+                <td>
+
+                    52
+
+                </td>
+
+                <td>
+
+                    8
+
+                </td>
+
+                <td>
+
+                    Tomorrow
+
+                </td>
+
+                <td>
+
+                    Evaluating
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    DBMS SQL Queries
+
+                </td>
+
+                <td>
+
+                    47
+
+                </td>
+
+                <td>
+
+                    13
+
+                </td>
+
+                <td>
+
+                    Friday
+
+                </td>
+
+                <td>
+
+                    Pending
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    DSA Linked Lists
+
+                </td>
+
+                <td>
+
+                    58
+
+                </td>
+
+                <td>
+
+                    4
+
+                </td>
+
+                <td>
+
+                    Monday
+
+                </td>
+
+                <td>
+
+                    Completed
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- STUDENT PDF EVALUATION -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Student PDF Evaluation
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Student
+
+                </th>
+
+                <th>
+
+                    Assignment
+
+                </th>
+
+                <th>
+
+                    PDF Status
+
+                </th>
+
+                <th>
+
+                    Marks
+
+                </th>
+
+                <th>
+
+                    Evaluation
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Ramya Sri
+
+                </td>
+
+                <td>
+
+                    AI Mini Project
+
+                </td>
+
+                <td>
+
+                    Uploaded ✅
+
+                </td>
+
+                <td>
+
+                    18/20
+
+                </td>
+
+                <td>
+
+                    Evaluated
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Rahul
+
+                </td>
+
+                <td>
+
+                    DBMS Assignment
+
+                </td>
+
+                <td>
+
+                    Uploaded ✅
+
+                </td>
+
+                <td>
+
+                    17/20
+
+                </td>
+
+                <td>
+
+                    Evaluated
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Priya
+
+                </td>
+
+                <td>
+
+                    DSA Assignment
+
+                </td>
+
+                <td>
+
+                    Pending ❌
+
+                </td>
+
+                <td>
+
+                    -
+
+                </td>
+
+                <td>
+
+                    Waiting
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- QUICK ACTIONS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Quick Faculty Actions
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Upload PDF Instructions
+
+                </h3>
+
+                <p>
+
+                    Share assignment guidelines and sample documents.
+
+                </p>
+
+                <button>
+
+                    Upload PDF
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Quiz Assignment
+
+                </h3>
+
+                <p>
+
+                    Create quizzes linked to assignments.
+
+                </p>
+
+                <button>
+
+                    Create Quiz
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Evaluation Reports
+
+                </h3>
+
+                <p>
+
+                    Analyze assignment performance of students.
+
+                </p>
+
+                <button>
+
+                    View Reports
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

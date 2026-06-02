@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Faculty Coding Management</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>Faculty Portal</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/faculty-dashboard">
+
+                <li>
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-courses">
+
+                <li>
+
+                    📚 Courses
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-assignments">
+
+                <li>
+
+                    📝 Assignments
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-attendance">
+
+                <li>
+
+                    📊 Attendance
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-coding">
+
+                <li class="active">
+
+                    💻 Coding Problems
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-students">
+
+                <li>
+
+                    👨‍🎓 Students
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-profile">
+
+                <li>
+
+                    👤 Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Coding Challenge Management 💻
+
+                </h1>
+
+                <p>
+
+                    Create coding problems, analyze submissions and monitor student coding progress.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CODING ANALYTICS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    48
+
+                </h2>
+
+                <p>
+
+                    Problems Uploaded
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    512
+
+                </h2>
+
+                <p>
+
+                    Student Submissions
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    84%
+
+                </h2>
+
+                <p>
+
+                    Completion Rate
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    18
+
+                </h2>
+
+                <p>
+
+                    Weak Coders Identified
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CREATE PROBLEM -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Upload New Coding Problem
+
+            </h2>
+
+        </div>
+
+        <div class="compiler-container">
+
+            <form>
+
+                <input
+                    type="text"
+                    placeholder="Problem Title"
+                    class="input-field"
+                >
+
+                <br><br>
+
+                <textarea
+                    placeholder="Problem Description"
+                    class="input-field input-box"
+                ></textarea>
+
+                <br><br>
+
+                <select class="input-field">
+
+                    <option>
+
+                        Easy
+
+                    </option>
+
+                    <option>
+
+                        Medium
+
+                    </option>
+
+                    <option>
+
+                        Hard
+
+                    </option>
+
+                </select>
+
+                <br><br>
+
+                <button
+                    type="submit"
+                    class="run-btn"
+                >
+
+                    Upload Problem
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- ACTIVE CODING PROBLEMS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Active Coding Challenges
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Binary Search
+
+                </h3>
+
+                <p>
+
+                    Difficulty: Medium
+
+                </p>
+
+                <p>
+
+                    124 Submissions
+
+                </p>
+
+                <button>
+
+                    View Analytics
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    SQL Queries
+
+                </h3>
+
+                <p>
+
+                    Difficulty: Easy
+
+                </p>
+
+                <p>
+
+                    148 Submissions
+
+                </p>
+
+                <button>
+
+                    Manage Problem
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Graph Algorithms
+
+                </h3>
+
+                <p>
+
+                    Difficulty: Hard
+
+                </p>
+
+                <p>
+
+                    72 Submissions
+
+                </p>
+
+                <button>
+
+                    View Reports
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- STUDENT CODING PERFORMANCE -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Student Coding Performance
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Student
+
+                </th>
+
+                <th>
+
+                    Problems Solved
+
+                </th>
+
+                <th>
+
+                    Accuracy
+
+                </th>
+
+                <th>
+
+                    Rank
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Rahul
+
+                </td>
+
+                <td>
+
+                    104
+
+                </td>
+
+                <td>
+
+                    97%
+
+                </td>
+
+                <td>
+
+                    #1
+
+                </td>
+
+                <td>
+
+                    Excellent 🏆
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Ramya Sri
+
+                </td>
+
+                <td>
+
+                    24
+
+                </td>
+
+                <td>
+
+                    84%
+
+                </td>
+
+                <td>
+
+                    #7
+
+                </td>
+
+                <td>
+
+                    Good ✅
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Priya
+
+                </td>
+
+                <td>
+
+                    12
+
+                </td>
+
+                <td>
+
+                    68%
+
+                </td>
+
+                <td>
+
+                    #20
+
+                </td>
+
+                <td>
+
+                    Warning ⚠
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- CODING ALERTS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Coding Analytics Alerts ⚠
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Weak Coders
+
+                </h3>
+
+                <p>
+
+                    18 students require additional coding practice.
+
+                </p>
+
+                <button>
+
+                    View Students
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Top Performers
+
+                </h3>
+
+                <p>
+
+                    Analyze department coding toppers and ranks.
+
+                </p>
+
+                <button>
+
+                    View Leaderboard
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Daily Challenge Reports
+
+                </h3>
+
+                <p>
+
+                    Monitor participation in coding challenges.
+
+                </p>
+
+                <button>
+
+                    Generate Reports
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

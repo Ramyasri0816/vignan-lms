@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Faculty Management</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>HOD Portal</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/hod-dashboard">
+
+                <li>
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+            <a href="/manage-faculty">
+
+                <li class="active">
+
+                    👨‍🏫 Faculty Management
+
+                </li>
+
+            </a>
+
+            <a href="/manage-students">
+
+                <li>
+
+                    👨‍🎓 Students
+
+                </li>
+
+            </a>
+
+            <a href="/department">
+
+                <li>
+
+                    🏢 Department
+
+                </li>
+
+            </a>
+
+            <a href="/analytics">
+
+                <li>
+
+                    📊 Analytics
+
+                </li>
+
+            </a>
+
+            <a href="/coding-reports">
+
+                <li>
+
+                    💻 Coding Reports
+
+                </li>
+
+            </a>
+
+            <a href="/hod-profile">
+
+                <li>
+
+                    👤 Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Faculty Administration 👨‍🏫
+
+                </h1>
+
+                <p>
+
+                    Manage faculty, assign subjects and monitor academic performance.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FACULTY STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    42
+
+                </h2>
+
+                <p>
+
+                    Total Faculty
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    91%
+
+                </h2>
+
+                <p>
+
+                    Faculty Attendance
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    28
+
+                </h2>
+
+                <p>
+
+                    Active Subjects
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    14
+
+                </h2>
+
+                <p>
+
+                    Subject Approvals Pending
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FACULTY CARDS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Faculty Profiles
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Dr. Harika Devi
+
+                </h3>
+
+                <p>
+
+                    Subject: Artificial Intelligence
+
+                </p>
+
+                <p>
+
+                    Attendance: 96%
+
+                </p>
+
+                <p>
+
+                    Experience: 8 Years
+
+                </p>
+
+                <p>
+
+                    Student Rating: 4.8/5
+
+                </p>
+
+                <button>
+
+                    View Faculty
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Dr. Srinivas
+
+                </h3>
+
+                <p>
+
+                    Subject: Full Stack Development
+
+                </p>
+
+                <p>
+
+                    Attendance: 94%
+
+                </p>
+
+                <p>
+
+                    Experience: 12 Years
+
+                </p>
+
+                <p>
+
+                    Student Rating: 4.6/5
+
+                </p>
+
+                <button>
+
+                    View Faculty
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Dr. Kavya
+
+                </h3>
+
+                <p>
+
+                    Subject: Data Structures
+
+                </p>
+
+                <p>
+
+                    Attendance: 92%
+
+                </p>
+
+                <p>
+
+                    Experience: 6 Years
+
+                </p>
+
+                <p>
+
+                    Student Rating: 4.5/5
+
+                </p>
+
+                <button>
+
+                    View Faculty
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ADD FACULTY -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Add New Faculty
+
+            </h2>
+
+        </div>
+
+        <div class="compiler-container">
+
+            <form>
+
+                <input
+                    type="text"
+                    placeholder="Faculty Name"
+                    class="input-field"
+                >
+
+                <br><br>
+
+                <input
+                    type="email"
+                    placeholder="Faculty Email"
+                    class="input-field"
+                >
+
+                <br><br>
+
+                <input
+                    type="text"
+                    placeholder="Department"
+                    class="input-field"
+                >
+
+                <br><br>
+
+                <input
+                    type="text"
+                    placeholder="Assign Subject"
+                    class="input-field"
+                >
+
+                <br><br>
+
+                <button
+                    type="submit"
+                    class="run-btn"
+                >
+
+                    Add Faculty
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- FACULTY WORKLOAD -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Faculty Workload Monitoring 📊
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Faculty
+
+                </th>
+
+                <th>
+
+                    Subjects
+
+                </th>
+
+                <th>
+
+                    Classes Taken
+
+                </th>
+
+                <th>
+
+                    Assignments Evaluated
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Dr. Harika Devi
+
+                </td>
+
+                <td>
+
+                    AI, DBMS
+
+                </td>
+
+                <td>
+
+                    84
+
+                </td>
+
+                <td>
+
+                    132
+
+                </td>
+
+                <td>
+
+                    Excellent 🏆
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Dr. Srinivas
+
+                </td>
+
+                <td>
+
+                    Full Stack
+
+                </td>
+
+                <td>
+
+                    78
+
+                </td>
+
+                <td>
+
+                    118
+
+                </td>
+
+                <td>
+
+                    Good ✅
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- APPROVAL SYSTEM -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Faculty Approval System ⚠
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Subject Approval Requests
+
+                </h3>
+
+                <p>
+
+                    6 new subjects are waiting for HOD approval.
+
+                </p>
+
+                <button>
+
+                    Approve Subjects
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Faculty Leave Requests
+
+                </h3>
+
+                <p>
+
+                    3 leave applications are pending approval.
+
+                </p>
+
+                <button>
+
+                    View Requests
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Faculty Performance Reports
+
+                </h3>
+
+                <p>
+
+                    Analyze teaching quality and student feedback.
+
+                </p>
+
+                <button>
+
+                    Generate Reports
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>HOD Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>HOD Portal</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/hod-dashboard">
+
+                <li class="active">
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+            <a href="/manage-faculty">
+
+                <li>
+
+                    👨‍🏫 Faculty Management
+
+                </li>
+
+            </a>
+
+            <a href="/manage-students">
+
+                <li>
+
+                    👨‍🎓 Student Monitoring
+
+                </li>
+
+            </a>
+
+            <a href="/department">
+
+                <li>
+
+                    🏢 Department Details
+
+                </li>
+
+            </a>
+
+            <a href="/analytics">
+
+                <li>
+
+                    📊 Academic Analytics
+
+                </li>
+
+            </a>
+
+            <a href="/coding-reports">
+
+                <li>
+
+                    💻 Coding Reports
+
+                </li>
+
+            </a>
+
+            <a href="/hod-profile">
+
+                <li>
+
+                    👤 HOD Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Department ERP Dashboard 👑
+
+                </h1>
+
+                <p>
+
+                    Monitor faculty, students, placements and department-wide academic growth.
+
+                </p>
+
+            </div>
+
+            <div class="profile-box">
+
+                <img
+                    src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                    alt=""
+                >
+
+                <div>
+
+                    <h3>
+
+                        Head of Department
+
+                    </h3>
+
+                    <p>
+
+                        Computer Science Engineering
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- OVERVIEW STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    850
+
+                </h2>
+
+                <p>
+
+                    Total Students
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    42
+
+                </h2>
+
+                <p>
+
+                    Faculty Members
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    92%
+
+                </h2>
+
+                <p>
+
+                    Department Attendance
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    76%
+
+                </h2>
+
+                <p>
+
+                    Coding Progress
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ANALYTICS CARDS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Department Analytics 📊
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Student Performance
+
+                </h3>
+
+                <p>
+
+                    Analyze toppers, weak students and placement-ready candidates.
+
+                </p>
+
+                <button>
+
+                    View Analytics
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Faculty Monitoring
+
+                </h3>
+
+                <p>
+
+                    Monitor teaching performance and faculty workload.
+
+                </p>
+
+                <button>
+
+                    View Faculty
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Coding Reports
+
+                </h3>
+
+                <p>
+
+                    Analyze coding rankings and practice statistics.
+
+                </p>
+
+                <button>
+
+                    View Reports
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- PLACEMENT ANALYTICS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Placement & Internship Analytics 🎯
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Category
+
+                </th>
+
+                <th>
+
+                    Students
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+                <th>
+
+                    Growth
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Placement Ready
+
+                </td>
+
+                <td>
+
+                    420
+
+                </td>
+
+                <td>
+
+                    Excellent ✅
+
+                </td>
+
+                <td>
+
+                    +12%
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Internships Completed
+
+                </td>
+
+                <td>
+
+                    312
+
+                </td>
+
+                <td>
+
+                    Good ✅
+
+                </td>
+
+                <td>
+
+                    +8%
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Coding Certified Students
+
+                </td>
+
+                <td>
+
+                    280
+
+                </td>
+
+                <td>
+
+                    Improving 📈
+
+                </td>
+
+                <td>
+
+                    +15%
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- FACULTY INSIGHTS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Faculty Insights 👨‍🏫
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Faculty
+
+                </th>
+
+                <th>
+
+                    Subjects
+
+                </th>
+
+                <th>
+
+                    Attendance
+
+                </th>
+
+                <th>
+
+                    Student Rating
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Dr. Harika Devi
+
+                </td>
+
+                <td>
+
+                    AI, DBMS
+
+                </td>
+
+                <td>
+
+                    95%
+
+                </td>
+
+                <td>
+
+                    4.8/5
+
+                </td>
+
+                <td>
+
+                    Excellent 🏆
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Dr. Srinivas
+
+                </td>
+
+                <td>
+
+                    Full Stack
+
+                </td>
+
+                <td>
+
+                    91%
+
+                </td>
+
+                <td>
+
+                    4.5/5
+
+                </td>
+
+                <td>
+
+                    Good ✅
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- ALERTS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Department Alerts ⚠
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Attendance Warnings
+
+                </h3>
+
+                <p>
+
+                    18 students are below 75% attendance.
+
+                </p>
+
+                <button>
+
+                    View Students
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Weak Coding Performance
+
+                </h3>
+
+                <p>
+
+                    24 students need coding improvement.
+
+                </p>
+
+                <button>
+
+                    View Reports
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Subject Approvals
+
+                </h3>
+
+                <p>
+
+                    6 new subjects waiting for approval.
+
+                </p>
+
+                <button>
+
+                    Approve Subjects
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

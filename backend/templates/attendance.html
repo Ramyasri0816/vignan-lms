@@ -1,0 +1,528 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Attendance Portal</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>Vignan LMS</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/student-dashboard">
+
+                <li>
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+            <a href="/courses">
+
+                <li>
+
+                    📚 Courses
+
+                </li>
+
+            </a>
+
+            <a href="/compiler">
+
+                <li>
+
+                    💻 Compiler
+
+                </li>
+
+            </a>
+
+            <a href="/coding-problems">
+
+                <li>
+
+                    🧠 Coding Problems
+
+                </li>
+
+            </a>
+
+            <a href="/assignments">
+
+                <li>
+
+                    📝 Assignments
+
+                </li>
+
+            </a>
+
+            <a href="/quizzes">
+
+                <li>
+
+                    📋 Quizzes
+
+                </li>
+
+            </a>
+
+            <a href="/attendance">
+
+                <li class="active">
+
+                    📊 Attendance
+
+                </li>
+
+            </a>
+
+            <a href="/profile">
+
+                <li>
+
+                    👤 Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Attendance Analytics 📊
+
+                </h1>
+
+                <p>
+
+                    Monitor your subject-wise attendance and eligibility status.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- WARNING -->
+
+        <div class="warning-box">
+
+            ⚠ Warning:
+            Students below 75% attendance are not eligible for semester examinations.
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    72%
+
+                </h2>
+
+                <p>
+
+                    Overall Attendance
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    68%
+
+                </h2>
+
+                <p>
+
+                    AI Attendance
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    82%
+
+                </h2>
+
+                <p>
+
+                    Full Stack Attendance
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    74%
+
+                </h2>
+
+                <p>
+
+                    DSA Attendance
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ATTENDANCE TABLE -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Subject-wise Attendance Report
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Subject
+
+                </th>
+
+                <th>
+
+                    Faculty
+
+                </th>
+
+                <th>
+
+                    Classes Held
+
+                </th>
+
+                <th>
+
+                    Classes Attended
+
+                </th>
+
+                <th>
+
+                    Percentage
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Artificial Intelligence
+
+                </td>
+
+                <td>
+
+                    Dr. Harika Devi
+
+                </td>
+
+                <td>
+
+                    50
+
+                </td>
+
+                <td>
+
+                    34
+
+                </td>
+
+                <td>
+
+                    68%
+
+                </td>
+
+                <td>
+
+                    Shortage ⚠
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Full Stack Development
+
+                </td>
+
+                <td>
+
+                    Dr. Srinivas
+
+                </td>
+
+                <td>
+
+                    48
+
+                </td>
+
+                <td>
+
+                    40
+
+                </td>
+
+                <td>
+
+                    82%
+
+                </td>
+
+                <td>
+
+                    Eligible ✅
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Data Structures
+
+                </td>
+
+                <td>
+
+                    Dr. Mahesh
+
+                </td>
+
+                <td>
+
+                    45
+
+                </td>
+
+                <td>
+
+                    33
+
+                </td>
+
+                <td>
+
+                    74%
+
+                </td>
+
+                <td>
+
+                    Warning ⚠
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- MONTHLY ANALYTICS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Monthly Attendance Overview
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    January
+
+                </h3>
+
+                <p>
+
+                    Attendance: 88%
+
+                </p>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    February
+
+                </h3>
+
+                <p>
+
+                    Attendance: 79%
+
+                </p>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    March
+
+                </h3>
+
+                <p>
+
+                    Attendance: 72%
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ELIGIBILITY STATUS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Exam Eligibility Status
+
+            </h2>
+
+        </div>
+
+        <div class="compiler-container">
+
+            <h3>
+
+                Current Eligibility Status
+
+            </h3>
+
+            <br>
+
+            <p>
+
+                ❌ You are currently below the required attendance percentage.
+
+            </p>
+
+            <br>
+
+            <p>
+
+                Attend upcoming classes regularly to maintain eligibility.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
+```

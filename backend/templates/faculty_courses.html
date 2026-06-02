@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Faculty Courses</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>Faculty Portal</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/faculty-dashboard">
+                <li>🏠 Dashboard</li>
+            </a>
+
+            <a href="/faculty-courses">
+                <li class="active">📚 Course Management</li>
+            </a>
+
+            <a href="/faculty-assignments">
+                <li>📝 Assignment Evaluation</li>
+            </a>
+
+            <a href="/faculty-attendance">
+                <li>📊 Attendance Management</li>
+            </a>
+
+            <a href="/faculty-coding">
+                <li>💻 Coding Problems</li>
+            </a>
+
+            <a href="/faculty-students">
+                <li>👨‍🎓 Student Analytics</li>
+            </a>
+
+            <a href="/faculty-profile">
+                <li>👤 Faculty Profile</li>
+            </a>
+
+            <a href="/logout">
+                <li>🚪 Logout</li>
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Course Management 📚
+
+                </h1>
+
+                <p>
+
+                    Add and manage courses, materials and quizzes.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>12</h2>
+
+                <p>Total Courses</p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>48</h2>
+
+                <p>Materials Uploaded</p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>320</h2>
+
+                <p>Students Enrolled</p>
+
+            </div>
+
+        </div>
+
+        <!-- ADD COURSE -->
+
+        <div class="course-card">
+
+            <h3>
+
+                Add New Course
+
+            </h3>
+
+            <br>
+
+            <input
+                type="text"
+                class="input-field"
+                placeholder="Enter Course Name"
+            >
+
+            <br><br>
+
+            <textarea
+                class="input-field input-box"
+                placeholder="Enter Course Description"
+            ></textarea>
+
+            <br><br>
+
+            <button class="run-btn">
+
+                Add Course
+
+            </button>
+
+        </div>
+
+        <!-- COURSES -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Existing Courses
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Artificial Intelligence
+
+                </h3>
+
+                <p>
+
+                    Materials Uploaded: 12
+
+                </p>
+
+                <p>
+
+                    Assignments: 5
+
+                </p>
+
+                <button>
+
+                    Manage Course
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Full Stack Development
+
+                </h3>
+
+                <p>
+
+                    Materials Uploaded: 9
+
+                </p>
+
+                <p>
+
+                    Assignments: 4
+
+                </p>
+
+                <button>
+
+                    Manage Course
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Data Structures
+
+                </h3>
+
+                <p>
+
+                    Materials Uploaded: 15
+
+                </p>
+
+                <p>
+
+                    Assignments: 7
+
+                </p>
+
+                <button>
+
+                    Manage Course
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

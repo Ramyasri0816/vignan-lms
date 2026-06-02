@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Faculty Attendance</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>Faculty Portal</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/faculty-dashboard">
+
+                <li>
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-courses">
+
+                <li>
+
+                    📚 Courses
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-assignments">
+
+                <li>
+
+                    📝 Assignments
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-attendance">
+
+                <li class="active">
+
+                    📊 Attendance
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-coding">
+
+                <li>
+
+                    💻 Coding Problems
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-students">
+
+                <li>
+
+                    👨‍🎓 Students
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-profile">
+
+                <li>
+
+                    👤 Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Attendance Management 📊
+
+                </h1>
+
+                <p>
+
+                    Monitor faculty workload and manage student attendance records.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ATTENDANCE STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    92%
+
+                </h2>
+
+                <p>
+
+                    Faculty Attendance
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    84
+
+                </h2>
+
+                <p>
+
+                    Classes Handled
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    312
+
+                </h2>
+
+                <p>
+
+                    Student Attendance Updated
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    18
+
+                </h2>
+
+                <p>
+
+                    Attendance Warnings
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FACULTY MONTHLY ATTENDANCE -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Faculty Monthly Attendance
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Month
+
+                </th>
+
+                <th>
+
+                    Working Days
+
+                </th>
+
+                <th>
+
+                    Present Days
+
+                </th>
+
+                <th>
+
+                    Classes Taken
+
+                </th>
+
+                <th>
+
+                    Attendance %
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    January
+
+                </td>
+
+                <td>
+
+                    24
+
+                </td>
+
+                <td>
+
+                    23
+
+                </td>
+
+                <td>
+
+                    82
+
+                </td>
+
+                <td>
+
+                    95%
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    February
+
+                </td>
+
+                <td>
+
+                    22
+
+                </td>
+
+                <td>
+
+                    20
+
+                </td>
+
+                <td>
+
+                    74
+
+                </td>
+
+                <td>
+
+                    90%
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    March
+
+                </td>
+
+                <td>
+
+                    25
+
+                </td>
+
+                <td>
+
+                    22
+
+                </td>
+
+                <td>
+
+                    84
+
+                </td>
+
+                <td>
+
+                    88%
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- STUDENT ATTENDANCE -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Student Attendance Monitoring
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Student
+
+                </th>
+
+                <th>
+
+                    Subject
+
+                </th>
+
+                <th>
+
+                    Attendance %
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Ramya Sri
+
+                </td>
+
+                <td>
+
+                    Artificial Intelligence
+
+                </td>
+
+                <td>
+
+                    72%
+
+                </td>
+
+                <td>
+
+                    Warning ⚠
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Rahul
+
+                </td>
+
+                <td>
+
+                    Full Stack Development
+
+                </td>
+
+                <td>
+
+                    94%
+
+                </td>
+
+                <td>
+
+                    Excellent ✅
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Priya
+
+                </td>
+
+                <td>
+
+                    Data Structures
+
+                </td>
+
+                <td>
+
+                    68%
+
+                </td>
+
+                <td>
+
+                    Shortage ❌
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- MARK ATTENDANCE -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Mark Student Attendance
+
+            </h2>
+
+        </div>
+
+        <div class="compiler-container">
+
+            <form>
+
+                <input
+                    type="text"
+                    placeholder="Student Name"
+                    class="input-field"
+                >
+
+                <br><br>
+
+                <input
+                    type="text"
+                    placeholder="Subject Name"
+                    class="input-field"
+                >
+
+                <br><br>
+
+                <select class="input-field">
+
+                    <option>
+
+                        Present
+
+                    </option>
+
+                    <option>
+
+                        Absent
+
+                    </option>
+
+                </select>
+
+                <br><br>
+
+                <button
+                    type="submit"
+                    class="run-btn"
+                >
+
+                    Update Attendance
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- ATTENDANCE ALERTS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Attendance Alerts ⚠
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Low Attendance Students
+
+                </h3>
+
+                <p>
+
+                    18 students are below 75% attendance.
+
+                </p>
+
+                <button>
+
+                    View Students
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Faculty Workload
+
+                </h3>
+
+                <p>
+
+                    You handled 84 classes this month.
+
+                </p>
+
+                <button>
+
+                    View Analytics
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Attendance Reports
+
+                </h3>
+
+                <p>
+
+                    Generate subject-wise attendance reports.
+
+                </p>
+
+                <button>
+
+                    Generate Report
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

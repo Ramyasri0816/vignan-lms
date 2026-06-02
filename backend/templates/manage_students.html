@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Student Management</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>HOD Portal</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/hod-dashboard">
+
+                <li>
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+            <a href="/manage-faculty">
+
+                <li>
+
+                    👨‍🏫 Faculty
+
+                </li>
+
+            </a>
+
+            <a href="/manage-students">
+
+                <li class="active">
+
+                    👨‍🎓 Students
+
+                </li>
+
+            </a>
+
+            <a href="/department">
+
+                <li>
+
+                    🏢 Department
+
+                </li>
+
+            </a>
+
+            <a href="/analytics">
+
+                <li>
+
+                    📊 Analytics
+
+                </li>
+
+            </a>
+
+            <a href="/coding-reports">
+
+                <li>
+
+                    💻 Coding Reports
+
+                </li>
+
+            </a>
+
+            <a href="/hod-profile">
+
+                <li>
+
+                    👤 Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Student Administration 👨‍🎓
+
+                </h1>
+
+                <p>
+
+                    Monitor attendance, placements, coding progress and academic performance.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- STUDENT ANALYTICS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    850
+
+                </h2>
+
+                <p>
+
+                    Total Students
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    92%
+
+                </h2>
+
+                <p>
+
+                    Average Attendance
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    420
+
+                </h2>
+
+                <p>
+
+                    Placement Ready
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    76%
+
+                </h2>
+
+                <p>
+
+                    Coding Completion
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- TOP STUDENTS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Top Performing Students 🏆
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Rahul
+
+                </h3>
+
+                <p>
+
+                    Attendance: 95%
+
+                </p>
+
+                <p>
+
+                    Coding Score: 97%
+
+                </p>
+
+                <p>
+
+                    Placement Status: Ready
+
+                </p>
+
+                <button>
+
+                    View Profile
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Ramya Sri
+
+                </h3>
+
+                <p>
+
+                    Attendance: 72%
+
+                </p>
+
+                <p>
+
+                    Coding Score: 84%
+
+                </p>
+
+                <p>
+
+                    Placement Status: Training
+
+                </p>
+
+                <button>
+
+                    View Profile
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Priya
+
+                </h3>
+
+                <p>
+
+                    Attendance: 68%
+
+                </p>
+
+                <p>
+
+                    Coding Score: 70%
+
+                </p>
+
+                <p>
+
+                    Placement Status: Improvement Required
+
+                </p>
+
+                <button>
+
+                    View Profile
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- STUDENT PERFORMANCE TABLE -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Student Performance Reports 📊
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Student
+
+                </th>
+
+                <th>
+
+                    Attendance
+
+                </th>
+
+                <th>
+
+                    Coding
+
+                </th>
+
+                <th>
+
+                    Quizzes
+
+                </th>
+
+                <th>
+
+                    Internships
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Rahul
+
+                </td>
+
+                <td>
+
+                    95%
+
+                </td>
+
+                <td>
+
+                    97%
+
+                </td>
+
+                <td>
+
+                    94%
+
+                </td>
+
+                <td>
+
+                    Completed
+
+                </td>
+
+                <td>
+
+                    Excellent 🏆
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Ramya Sri
+
+                </td>
+
+                <td>
+
+                    72%
+
+                </td>
+
+                <td>
+
+                    84%
+
+                </td>
+
+                <td>
+
+                    87%
+
+                </td>
+
+                <td>
+
+                    Ongoing
+
+                </td>
+
+                <td>
+
+                    Good ✅
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Priya
+
+                </td>
+
+                <td>
+
+                    68%
+
+                </td>
+
+                <td>
+
+                    70%
+
+                </td>
+
+                <td>
+
+                    72%
+
+                </td>
+
+                <td>
+
+                    Not Started
+
+                </td>
+
+                <td>
+
+                    Warning ⚠
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- ATTENDANCE WARNINGS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Attendance Shortage Alerts ⚠
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Students Below 75%
+
+                </h3>
+
+                <p>
+
+                    18 students are under attendance shortage.
+
+                </p>
+
+                <button>
+
+                    View Students
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Weak Coding Performance
+
+                </h3>
+
+                <p>
+
+                    24 students require coding practice support.
+
+                </p>
+
+                <button>
+
+                    View Reports
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Placement Preparation
+
+                </h3>
+
+                <p>
+
+                    420 students are eligible for placements.
+
+                </p>
+
+                <button>
+
+                    View Analytics
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- INTERNSHIP ANALYTICS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Internship Analytics 🎯
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Category
+
+                </th>
+
+                <th>
+
+                    Students
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Internships Completed
+
+                </td>
+
+                <td>
+
+                    312
+
+                </td>
+
+                <td>
+
+                    Excellent ✅
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Ongoing Internships
+
+                </td>
+
+                <td>
+
+                    198
+
+                </td>
+
+                <td>
+
+                    Active 📈
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Placement Training
+
+                </td>
+
+                <td>
+
+                    420
+
+                </td>
+
+                <td>
+
+                    Ready 🚀
+
+                </td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

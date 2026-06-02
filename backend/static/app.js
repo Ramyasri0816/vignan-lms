@@ -1,0 +1,1 @@
+console.log("Vignan University LMS Loaded Successfully")

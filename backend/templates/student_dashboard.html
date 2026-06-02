@@ -1,0 +1,613 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Student Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>Vignan LMS</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/student-dashboard">
+
+                <li class="active">
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+            <a href="/courses">
+
+                <li>
+
+                    📚 Courses
+
+                </li>
+
+            </a>
+
+            <a href="/compiler">
+
+                <li>
+
+                    💻 Compiler
+
+                </li>
+
+            </a>
+
+            <a href="/coding-problems">
+
+                <li>
+
+                    🧠 Coding Problems
+
+                </li>
+
+            </a>
+
+            <a href="/assignments">
+
+                <li>
+
+                    📝 Assignments
+
+                </li>
+
+            </a>
+
+            <a href="/quizzes">
+
+                <li>
+
+                    📋 Quizzes
+
+                </li>
+
+            </a>
+
+            <a href="/attendance">
+
+                <li>
+
+                    📊 Attendance
+
+                </li>
+
+            </a>
+
+            <a href="/profile">
+
+                <li>
+
+                    👤 Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Welcome Back Ramya 👋
+
+                </h1>
+
+                <p>
+
+                    Practice coding, complete assignments and improve your skills.
+
+                </p>
+
+            </div>
+
+            <div class="profile-box">
+
+                <img
+                    src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                    alt=""
+                >
+
+                <div>
+
+                    <h3>
+
+                        Ramya Sri
+
+                    </h3>
+
+                    <p>
+
+                        CSE Student
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ATTENDANCE WARNING -->
+
+        <div class="warning-box">
+
+            ⚠ Your attendance is below 75%.
+            Please attend classes regularly.
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    72%
+
+                </h2>
+
+                <p>
+
+                    Attendance
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    6
+
+                </h2>
+
+                <p>
+
+                    Active Courses
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    24
+
+                </h2>
+
+                <p>
+
+                    Coding Problems Solved
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    3
+
+                </h2>
+
+                <p>
+
+                    Pending Assignments
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CONTINUE LEARNING -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Learning Modules
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Artificial Intelligence
+
+                </h3>
+
+                <p>
+
+                    Faculty uploaded notes, quizzes and coding exercises.
+
+                </p>
+
+                <button>
+
+                    Open Course
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Full Stack Development
+
+                </h3>
+
+                <p>
+
+                    HTML, CSS, JavaScript, React and backend APIs.
+
+                </p>
+
+                <button>
+
+                    Open Course
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Data Structures
+
+                </h3>
+
+                <p>
+
+                    Practice linked lists, trees and graph algorithms.
+
+                </p>
+
+                <button>
+
+                    Open Course
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CODING PRACTICE -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Daily Coding Practice
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Problem of the Day
+
+                </h3>
+
+                <p>
+
+                    Binary Search Implementation
+
+                </p>
+
+                <button>
+
+                    Solve Problem
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Coding Streak
+
+                </h3>
+
+                <p>
+
+                    12 Days Continuous Practice 🔥
+
+                </p>
+
+                <button>
+
+                    View Progress
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Leaderboard Rank
+
+                </h3>
+
+                <p>
+
+                    Rank #7 in CSE Department
+
+                </p>
+
+                <button>
+
+                    View Leaderboard
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- QUIZZES -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Upcoming Quizzes
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Subject
+
+                </th>
+
+                <th>
+
+                    Quiz
+
+                </th>
+
+                <th>
+
+                    Date
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    AI
+
+                </td>
+
+                <td>
+
+                    Machine Learning Basics
+
+                </td>
+
+                <td>
+
+                    Tomorrow
+
+                </td>
+
+                <td>
+
+                    Pending
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    DBMS
+
+                </td>
+
+                <td>
+
+                    SQL Queries Quiz
+
+                </td>
+
+                <td>
+
+                    Friday
+
+                </td>
+
+                <td>
+
+                    Pending
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- ONLINE COMPILER -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Online Compiler
+
+            </h2>
+
+        </div>
+
+        <div class="compiler-container">
+
+            <div class="compiler-top">
+
+                <select>
+
+                    <option>
+
+                        Python
+
+                    </option>
+
+                    <option>
+
+                        C
+
+                    </option>
+
+                    <option>
+
+                        C++
+
+                    </option>
+
+                    <option>
+
+                        Java
+
+                    </option>
+
+                </select>
+
+                <button class="run-btn">
+
+                    ▶ Run Code
+
+                </button>
+
+            </div>
+
+            <textarea>
+print("Welcome to Vignan LMS")
+            </textarea>
+
+            <div class="output-box">
+
+                <h3>
+
+                    Output
+
+                </h3>
+
+                <p>
+
+                    Welcome to Vignan LMS
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
+```

@@ -1,0 +1,575 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Online Quizzes</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>Vignan LMS</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/student-dashboard">
+
+                <li>
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+            <a href="/courses">
+
+                <li>
+
+                    📚 Courses
+
+                </li>
+
+            </a>
+
+            <a href="/compiler">
+
+                <li>
+
+                    💻 Compiler
+
+                </li>
+
+            </a>
+
+            <a href="/coding-problems">
+
+                <li>
+
+                    🧠 Coding Problems
+
+                </li>
+
+            </a>
+
+            <a href="/assignments">
+
+                <li>
+
+                    📝 Assignments
+
+                </li>
+
+            </a>
+
+            <a href="/quizzes">
+
+                <li class="active">
+
+                    📋 Quizzes
+
+                </li>
+
+            </a>
+
+            <a href="/attendance">
+
+                <li>
+
+                    📊 Attendance
+
+                </li>
+
+            </a>
+
+            <a href="/profile">
+
+                <li>
+
+                    👤 Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Online Quiz Portal 📋
+
+                </h1>
+
+                <p>
+
+                    Attempt quizzes uploaded by faculty and check instant results.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- QUIZ STATS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    18
+
+                </h2>
+
+                <p>
+
+                    Quizzes Completed
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    87%
+
+                </h2>
+
+                <p>
+
+                    Average Score
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    4
+
+                </h2>
+
+                <p>
+
+                    Pending Quizzes
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    #7
+
+                </h2>
+
+                <p>
+
+                    Department Rank
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- AVAILABLE QUIZZES -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Available Subject Quizzes
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Artificial Intelligence Quiz
+
+                </h3>
+
+                <p>
+
+                    20 Questions • 30 Minutes
+
+                </p>
+
+                <p>
+
+                    Faculty: Dr. Harika Devi
+
+                </p>
+
+                <button>
+
+                    Start Quiz
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    DBMS Quiz
+
+                </h3>
+
+                <p>
+
+                    SQL Queries & ER Diagrams
+
+                </p>
+
+                <p>
+
+                    Faculty: Dr. Srinivas
+
+                </p>
+
+                <button>
+
+                    Start Quiz
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Data Structures Quiz
+
+                </h3>
+
+                <p>
+
+                    Arrays, Trees & Graphs
+
+                </p>
+
+                <p>
+
+                    Faculty: Dr. Mahesh
+
+                </p>
+
+                <button>
+
+                    Start Quiz
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- QUIZ RESULTS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Recent Quiz Results
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Subject
+
+                </th>
+
+                <th>
+
+                    Quiz
+
+                </th>
+
+                <th>
+
+                    Score
+
+                </th>
+
+                <th>
+
+                    Result
+
+                </th>
+
+                <th>
+
+                    Rank
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Artificial Intelligence
+
+                </td>
+
+                <td>
+
+                    ML Basics Quiz
+
+                </td>
+
+                <td>
+
+                    18/20
+
+                </td>
+
+                <td>
+
+                    Passed ✅
+
+                </td>
+
+                <td>
+
+                    #5
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    DBMS
+
+                </td>
+
+                <td>
+
+                    SQL Queries Quiz
+
+                </td>
+
+                <td>
+
+                    15/20
+
+                </td>
+
+                <td>
+
+                    Passed ✅
+
+                </td>
+
+                <td>
+
+                    #8
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Data Structures
+
+                </td>
+
+                <td>
+
+                    Trees & Graphs Quiz
+
+                </td>
+
+                <td>
+
+                    9/20
+
+                </td>
+
+                <td>
+
+                    Failed ❌
+
+                </td>
+
+                <td>
+
+                    #20
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- TOP PERFORMERS -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Top Quiz Performers 🏆
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Rahul
+
+                </h3>
+
+                <p>
+
+                    Average Score: 96%
+
+                </p>
+
+                <p>
+
+                    Rank #1
+
+                </p>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Ramya Sri
+
+                </h3>
+
+                <p>
+
+                    Average Score: 87%
+
+                </p>
+
+                <p>
+
+                    Rank #7
+
+                </p>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Priya
+
+                </h3>
+
+                <p>
+
+                    Average Score: 84%
+
+                </p>
+
+                <p>
+
+                    Rank #9
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
+```

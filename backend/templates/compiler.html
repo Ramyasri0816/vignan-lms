@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Online Compiler</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>Vignan LMS</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/student-dashboard">
+                <li>🏠 Dashboard</li>
+            </a>
+
+            <a href="/courses">
+                <li>📚 Courses</li>
+            </a>
+
+            <a href="/compiler">
+                <li class="active">💻 Compiler</li>
+            </a>
+
+            <a href="/coding-problems">
+                <li>🧠 Coding Problems</li>
+            </a>
+
+            <a href="/quizzes">
+                <li>📝 Quizzes</li>
+            </a>
+
+            <a href="/attendance">
+                <li>📊 Attendance</li>
+            </a>
+
+            <a href="/assignments">
+                <li>📝 Assignments</li>
+            </a>
+
+            <a href="/profile">
+                <li>👤 Profile</li>
+            </a>
+
+            <a href="/logout">
+                <li>🚪 Logout</li>
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Online Compiler 💻
+
+                </h1>
+
+                <p>
+
+                    Practice and execute code directly inside LMS.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- COMPILER CARD -->
+
+        <div class="compiler-wrapper">
+
+            <!-- HEADER -->
+
+            <div class="compiler-top">
+
+                <select class="compiler-select">
+
+                    <option>Python</option>
+                    <option>C</option>
+                    <option>C++</option>
+                    <option>Java</option>
+
+                </select>
+
+                <button class="run-btn">
+
+                    ▶ Run Code
+
+                </button>
+
+            </div>
+
+            <!-- CODE EDITOR -->
+
+            <textarea
+                class="code-editor"
+                placeholder="Write your code here..."
+            >
+print("Welcome to Vignan LMS 🚀")
+            </textarea>
+
+            <!-- INPUT + OUTPUT -->
+
+            <div class="compiler-bottom">
+
+                <!-- CUSTOM INPUT -->
+
+                <div class="compiler-box">
+
+                    <h3>
+
+                        Custom Input
+
+                    </h3>
+
+                    <textarea
+                        class="small-editor"
+                        placeholder="Enter input here..."
+                    ></textarea>
+
+                </div>
+
+                <!-- OUTPUT -->
+
+                <div class="compiler-box">
+
+                    <h3>
+
+                        Output
+
+                    </h3>
+
+                    <div class="output-box">
+
+                        Welcome to Vignan LMS 🚀
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

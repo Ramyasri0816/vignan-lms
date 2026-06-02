@@ -1,0 +1,718 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Faculty Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+
+            <h2>Faculty Portal</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <a href="/faculty-dashboard">
+
+                <li class="active">
+
+                    🏠 Dashboard
+
+                </li>
+
+            </a>
+
+         <a href="/faculty-courses">
+    <li>📚 Course Management</li>
+</a>
+
+            <a href="/faculty-assignments">
+
+                <li>
+
+                    📝 Assignment Evaluation
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-attendance">
+
+                <li>
+
+                    📊 Attendance Management
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-coding">
+
+                <li>
+
+                    💻 Coding Problems
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-students">
+
+                <li>
+
+                    👨‍🎓 Student Analytics
+
+                </li>
+
+            </a>
+
+            <a href="/faculty-profile">
+
+                <li>
+
+                    👤 Faculty Profile
+
+                </li>
+
+            </a>
+
+            <a href="/logout">
+
+                <li>
+
+                    🚪 Logout
+
+                </li>
+
+            </a>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+
+                    Faculty Management ERP 👨‍🏫
+
+                </h1>
+
+                <p>
+
+                    Manage subjects, assignments, coding practice and student performance.
+
+                </p>
+
+            </div>
+
+            <div class="profile-box">
+
+                <img
+                    src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                    alt=""
+                >
+
+                <div>
+
+                    <h3>
+
+                        Dr. Srinivas
+
+                    </h3>
+
+                    <p>
+
+                        CSE Department Faculty
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FACULTY ANALYTICS -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card purple">
+
+                <h2>
+
+                    6
+
+                </h2>
+
+                <p>
+
+                    Subjects Handling
+
+                </p>
+
+            </div>
+
+            <div class="stat-card blue">
+
+                <h2>
+
+                    132
+
+                </h2>
+
+                <p>
+
+                    Assignments Evaluated
+
+                </p>
+
+            </div>
+
+            <div class="stat-card pink">
+
+                <h2>
+
+                    48
+
+                </h2>
+
+                <p>
+
+                    Coding Problems Uploaded
+
+                </p>
+
+            </div>
+
+            <div class="stat-card orange">
+
+                <h2>
+
+                    91%
+
+                </h2>
+
+                <p>
+
+                    Student Performance Rate
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- COURSE MANAGEMENT -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Course Management 📚
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Artificial Intelligence
+
+                </h3>
+
+                <p>
+
+                    Upload notes, quizzes and assignments for AI students.
+
+                </p>
+
+                <button>
+
+                    Manage Course
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Full Stack Development
+
+                </h3>
+
+                <p>
+
+                    Add topics, coding exercises and learning materials.
+
+                </p>
+
+                <button>
+
+                    Manage Course
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Data Structures
+
+                </h3>
+
+                <p>
+
+                    Monitor coding performance and student progress.
+
+                </p>
+
+                <button>
+
+                    Manage Course
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ASSIGNMENT MANAGEMENT -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Assignment Evaluation Panel 📝
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Assignment
+
+                </th>
+
+                <th>
+
+                    Submitted
+
+                </th>
+
+                <th>
+
+                    Pending
+
+                </th>
+
+                <th>
+
+                    Deadline
+
+                </th>
+
+                <th>
+
+                    Status
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    AI Mini Project
+
+                </td>
+
+                <td>
+
+                    52
+
+                </td>
+
+                <td>
+
+                    8
+
+                </td>
+
+                <td>
+
+                    Tomorrow
+
+                </td>
+
+                <td>
+
+                    Evaluating
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    DBMS SQL Queries
+
+                </td>
+
+                <td>
+
+                    47
+
+                </td>
+
+                <td>
+
+                    13
+
+                </td>
+
+                <td>
+
+                    Friday
+
+                </td>
+
+                <td>
+
+                    Pending
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    DSA Linked Lists
+
+                </td>
+
+                <td>
+
+                    58
+
+                </td>
+
+                <td>
+
+                    4
+
+                </td>
+
+                <td>
+
+                    Monday
+
+                </td>
+
+                <td>
+
+                    Completed
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- STUDENT PERFORMANCE -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Student Performance Analytics 📊
+
+            </h2>
+
+        </div>
+
+        <table>
+
+            <tr>
+
+                <th>
+
+                    Student
+
+                </th>
+
+                <th>
+
+                    Attendance
+
+                </th>
+
+                <th>
+
+                    Coding Score
+
+                </th>
+
+                <th>
+
+                    Quiz Average
+
+                </th>
+
+                <th>
+
+                    Performance
+
+                </th>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Ramya Sri
+
+                </td>
+
+                <td>
+
+                    72%
+
+                </td>
+
+                <td>
+
+                    84%
+
+                </td>
+
+                <td>
+
+                    87%
+
+                </td>
+
+                <td>
+
+                    Good ✅
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Rahul
+
+                </td>
+
+                <td>
+
+                    95%
+
+                </td>
+
+                <td>
+
+                    96%
+
+                </td>
+
+                <td>
+
+                    94%
+
+                </td>
+
+                <td>
+
+                    Excellent 🏆
+
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+
+                    Priya
+
+                </td>
+
+                <td>
+
+                    68%
+
+                </td>
+
+                <td>
+
+                    72%
+
+                </td>
+
+                <td>
+
+                    70%
+
+                </td>
+
+                <td>
+
+                    Warning ⚠
+
+                </td>
+
+            </tr>
+
+        </table>
+
+        <!-- CODING MANAGEMENT -->
+
+        <div class="section-title">
+
+            <h2>
+
+                Coding Practice Management 💻
+
+            </h2>
+
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <h3>
+
+                    Daily Coding Problems
+
+                </h3>
+
+                <p>
+
+                    Upload coding challenges for students every day.
+
+                </p>
+
+                <button>
+
+                    Upload Problem
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Coding Leaderboard
+
+                </h3>
+
+                <p>
+
+                    Analyze top coders and weak performers.
+
+                </p>
+
+                <button>
+
+                    View Rankings
+
+                </button>
+
+            </div>
+
+            <div class="course-card">
+
+                <h3>
+
+                    Quiz Management
+
+                </h3>
+
+                <p>
+
+                    Create and manage subject-wise quizzes.
+
+                </p>
+
+                <button>
+
+                    Manage Quizzes
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
+
