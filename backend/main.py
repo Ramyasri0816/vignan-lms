@@ -281,3 +281,50 @@ def hod_profile(request: Request):
         request=request,
         name="hod_profile.html"
     )
+# ======================================================
+
+# FORGOT PASSWORD PAGE
+
+# ======================================================
+
+@app.get("/forgot-password")
+def forgot_password_page(request: Request):
+ return templates.TemplateResponse(
+    "forgot_password.html",
+    {
+        "request": request
+    }
+)
+
+
+# ======================================================
+
+# VERIFY OTP PAGE
+
+# ======================================================
+
+@app.get("/verify-otp")
+def verify_otp_page(request: Request):
+ return templates.TemplateResponse(
+    "verify_otp.html",
+    {
+        "request": request
+    }
+)
+
+
+# ======================================================
+
+# RESET PASSWORD PAGE
+
+# ======================================================
+
+@app.get("/reset-password")
+def reset_password_page(request: Request):
+ return templates.TemplateResponse(
+    "reset_password.html",
+    {
+        "request": request
+    }
+)
+
