@@ -16,38 +16,18 @@ from email.mime.multipart import MIMEMultipart
 
 router = APIRouter()
 
-# ==========================================
-# OTP STORAGE
-# ==========================================
-
 otp_storage = {}
-
-# ==========================================
-# EMAIL CONFIG
-# ==========================================
 
 EMAIL_ADDRESS = "ramyasriinagalla60@gmail.com"
 EMAIL_PASSWORD = "zldsgqmqjxtrdtkv"
 
-# ==========================================
-# JWT CONFIG
-# ==========================================
-
 SECRET_KEY = "supersecretkey"
 ALGORITHM = "HS256"
-
-# ==========================================
-# PASSWORD HASHING
-# ==========================================
 
 pwd_context = CryptContext(
     schemes=["bcrypt"],
     deprecated="auto"
 )
-
-# ==========================================
-# DATABASE SESSION
-# ==========================================
 
 def get_db():
 
@@ -59,20 +39,14 @@ def get_db():
     finally:
         db.close()
 
-# ==========================================
-# SIGNUP
-# ==========================================
-
 @router.post("/signup")
 def signup(
-
     full_name: str = Form(...),
     email: str = Form(...),
     password: str = Form(...),
     role: str = Form(...),
     department: str = Form(...),
     db: Session = Depends(get_db)
-
 ):
 
     existing_user = db.query(User).filter(
@@ -86,18 +60,14 @@ def signup(
             detail="Email already registered"
         )
 
-    hashed_password = pwd_context.hash(
-        password[:72]
-    )
+    hashed_password = pwd_context.hash(password[:72])
 
     new_user = User(
-
         full_name=full_name,
         email=email,
         password=hashed_password,
         role=role,
         department=department
-
     )
 
     db.add(new_user)
@@ -124,17 +94,11 @@ def signup(
             status_code=303
         )
 
-# ==========================================
-# LOGIN
-# ==========================================
-
 @router.post("/login")
 def login(
-
     email: str = Form(...),
     password: str = Form(...),
     db: Session = Depends(get_db)
-
 ):
 
     user = db.query(User).filter(
@@ -159,15 +123,12 @@ def login(
         )
 
     token = jwt.encode(
-
         {
             "sub": user.email,
             "role": user.role
         },
-
         SECRET_KEY,
         algorithm=ALGORITHM
-
     )
 
     if user.role == "student":
@@ -199,10 +160,6 @@ def login(
 
     return response
 
-# ==========================================
-# LOGOUT
-# ==========================================
-
 @router.get("/logout")
 def logout():
 
@@ -217,16 +174,10 @@ def logout():
 
     return response
 
-# ==========================================
-# SEND OTP
-# ==========================================
-
 @router.post("/send-otp")
 def send_otp(
-
     email: str = Form(...),
     db: Session = Depends(get_db)
-
 ):
 
     user = db.query(User).filter(
@@ -295,16 +246,10 @@ Vignan LMS ERP
         status_code=303
     )
 
-# ==========================================
-# VERIFY OTP
-# ==========================================
-
 @router.post("/verify-otp")
 def verify_otp(
-
     email: str = Form(...),
     otp: str = Form(...)
-
 ):
 
     stored_otp = otp_storage.get(email)
@@ -328,17 +273,11 @@ def verify_otp(
         status_code=303
     )
 
-# ==========================================
-# RESET PASSWORD
-# ==========================================
-
 @router.post("/reset-password")
 def reset_password(
-
     email: str = Form(...),
     new_password: str = Form(...),
     db: Session = Depends(get_db)
-
 ):
 
     user = db.query(User).filter(

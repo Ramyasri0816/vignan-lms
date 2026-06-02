@@ -21,15 +21,16 @@ Base.metadata.create_all(bind=engine)
 # STATIC FILES
 # ======================================================
 
-
-
 app.mount(
     "/static",
     StaticFiles(directory="static"),
     name="static"
 )
 
+# ======================================================
 # TEMPLATES
+# ======================================================
+
 templates = Jinja2Templates(
     directory="templates"
 )
@@ -147,6 +148,7 @@ def profile_page(request: Request):
         request=request,
         name="profile.html"
     )
+
 # ======================================================
 # CODING PROBLEMS
 # ======================================================
@@ -158,6 +160,8 @@ def coding_problems(request: Request):
         request=request,
         name="coding_problems.html"
     )
+
+# ======================================================
 # FACULTY DASHBOARD
 # ======================================================
 
@@ -168,6 +172,7 @@ def faculty_dashboard(request: Request):
         request=request,
         name="faculty_dashboard.html"
     )
+
 @app.get("/faculty-courses")
 def faculty_courses(request: Request):
 
@@ -199,6 +204,7 @@ def faculty_profile(request: Request):
         request=request,
         name="faculty_profile.html"
     )
+
 # ======================================================
 # FACULTY ASSIGNMENTS
 # ======================================================
@@ -266,6 +272,7 @@ def coding_reports(request: Request):
         request=request,
         name="coding_reports.html"
     )
+
 @app.get("/analytics")
 def analytics_page(request: Request):
 
@@ -281,50 +288,39 @@ def hod_profile(request: Request):
         request=request,
         name="hod_profile.html"
     )
+
 # ======================================================
-
 # FORGOT PASSWORD PAGE
-
 # ======================================================
 
 @app.get("/forgot-password")
 def forgot_password_page(request: Request):
- return templates.TemplateResponse(
-    "forgot_password.html",
-    {
-        "request": request
-    }
-)
 
+    return templates.TemplateResponse(
+        request=request,
+        name="forgot_password.html"
+    )
 
 # ======================================================
-
 # VERIFY OTP PAGE
-
 # ======================================================
 
 @app.get("/verify-otp")
 def verify_otp_page(request: Request):
- return templates.TemplateResponse(
-    "verify_otp.html",
-    {
-        "request": request
-    }
-)
 
+    return templates.TemplateResponse(
+        request=request,
+        name="verify_otp.html"
+    )
 
 # ======================================================
-
 # RESET PASSWORD PAGE
-
 # ======================================================
 
 @app.get("/reset-password")
 def reset_password_page(request: Request):
- return templates.TemplateResponse(
-    "reset_password.html",
-    {
-        "request": request
-    }
-)
 
+    return templates.TemplateResponse(
+        request=request,
+        name="reset_password.html"
+    )
